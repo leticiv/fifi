@@ -118,3 +118,7 @@ fifi/
 ├── state/
 └── logs/
 ```
+
+
+## Documentation
+- [create quickstart guide for windows/mac/linux](docs/QUICKSTART.md)
